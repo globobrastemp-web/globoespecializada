@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#788790"/><stop offset=".18" stop-color="#f8fafb"/><stop offset=".42" stop-color="#b3bec4"/><stop offset=".66" stop-color="#f4f6f7"/><stop offset="1" stop-color="#78868f"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#66899a"/><stop offset=".38" stop-color="#102c3c"/><stop offset=".67" stop-color="#31566a"/><stop offset="1" stop-color="#081723"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".36" stop-color="#84939b"/><stop offset=".68" stop-color="#eef2f4"/><stop offset="1" stop-color="#687984"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.2" width="1.6" height="1.6"><feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#283d49" flood-opacity=".28"/></filter>
+  </defs>
+  <ellipse cx="320" cy="414" rx="145" ry="15" fill="#5e6f79" opacity=".22"/>
+  <g filter="url(#shadow)">
+    <rect x="181" y="72" width="278" height="320" rx="21" fill="url(#steel)" stroke="#778791" stroke-width="2"/>
+    <path d="M189 82h262v48H189z" fill="#fff" opacity=".18"/>
+    <rect x="208" y="94" width="83" height="20" rx="5" fill="#152a37"/>
+    <circle cx="348" cy="104" r="17" fill="url(#rim)" stroke="#63737c" stroke-width="2"/>
+    <circle cx="410" cy="104" r="5" fill="#60c5d5"/>
+    <circle cx="430" cy="104" r="3" fill="#d2a35a"/>
+    <circle cx="320" cy="259" r="105" fill="url(#rim)" stroke="#62747e" stroke-width="4"/>
+    <circle cx="320" cy="259" r="84" fill="url(#glass)" stroke="#f5f7f8" stroke-width="5"/>
+    <path d="M258 283c28-42 94-47 125-4" fill="none" stroke="#70d0d5" stroke-width="5" opacity=".8"/>
+    <path d="M263 197c20-26 44-37 70-39" fill="none" stroke="#fff" stroke-width="12" opacity=".14" stroke-linecap="round"/>
+    <path d="M207 395v11M433 395v11" stroke="#35434c" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <g fill="#4a6978" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">
+    <text x="55" y="152">LAVAGEM +</text><text x="55" y="170">SECAGEM</text>
+    <path d="M134 165h46M459 300h69" stroke="#5b8495" stroke-width="1.5"/>
+    <circle cx="181" cy="165" r="3" fill="#65b9c9"/><circle cx="459" cy="300" r="3" fill="#65b9c9"/>
+    <text x="535" y="304">TAMBOR</text>
+  </g>
+</svg>

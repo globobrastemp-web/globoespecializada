@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#788790"/><stop offset=".18" stop-color="#f8fafb"/><stop offset=".42" stop-color="#b3bec4"/><stop offset=".66" stop-color="#f4f6f7"/><stop offset="1" stop-color="#78868f"/></linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29485b"/><stop offset=".5" stop-color="#0e2738"/><stop offset="1" stop-color="#071620"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".55"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset=".72" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.2" width="1.6" height="1.6"><feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#283d49" flood-opacity=".28"/></filter>
+    <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1h4M0 3h4" stroke="#fff" stroke-opacity=".12" stroke-width=".5"/></pattern>
+  </defs>
+  <ellipse cx="320" cy="414" rx="118" ry="15" fill="#5e6f79" opacity=".22"/>
+  <g filter="url(#shadow)">
+    <rect x="223" y="36" width="194" height="354" rx="18" fill="url(#steel)" stroke="#778791" stroke-width="2"/>
+    <rect x="235" y="48" width="170" height="330" rx="11" fill="url(#shine)" opacity=".8"/>
+    <rect x="223" y="36" width="194" height="354" rx="18" fill="url(#grain)" opacity=".45"/>
+    <path d="M225 155h190" stroke="#74828a" stroke-width="3"/>
+    <path d="M386 82v48M386 176v72" stroke="#51616b" stroke-width="6" stroke-linecap="round"/>
+    <rect x="248" y="56" width="74" height="7" rx="3" fill="#fff" opacity=".55"/>
+    <circle cx="248" cy="77" r="4" fill="#d2a35a"/>
+    <path d="M251 392v12M389 392v12" stroke="#35434c" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <g fill="#4a6978" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">
+    <text x="74" y="123">CONTROLE DE</text><text x="74" y="141">TEMPERATURA</text>
+    <path d="M165 137h49M418 253h56" stroke="#5b8495" stroke-width="1.5"/>
+    <circle cx="218" cy="137" r="3" fill="#65b9c9"/><circle cx="418" cy="253" r="3" fill="#65b9c9"/>
+    <text x="484" y="257">VEDAÇÃO</text>
+  </g>
+</svg>
