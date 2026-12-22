@@ -46,6 +46,7 @@ a { color: inherit; text-decoration: none; }
 .hero h1 { max-width: 720px; margin: 0; font-size: clamp(44px, 5vw, 72px); line-height: 1.02; letter-spacing: -3.5px; }
 .hero h1 span { display: block; margin-top: 8px; color: #d4e1ea; }
 .hero-lead { max-width: 610px; margin: 28px 0; color: #bdc8dc; font-size: 18px; line-height: 1.55; }
+.hero-notice { max-width: 610px; margin: -12px 0 24px; padding: 11px 14px; border-left: 3px solid #e7ad55; background: rgba(231,173,85,.1); color: #ffe0aa; font-size: 14px; line-height: 1.5; }
 .hero-actions { display: flex; gap: 12px; }
 .button { min-height: 58px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 0 24px; border: 1px solid transparent; border-radius: 8px; font-size: 15px; font-weight: 800; }
 .button svg { width: 24px; height: 24px; }
