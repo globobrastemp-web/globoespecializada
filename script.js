@@ -14,14 +14,15 @@ header?.querySelectorAll(".desktop-nav a").forEach((link) => {
   });
 });
 
-document.querySelectorAll('a[href*="wa.me"]').forEach((link) => {
-  link.addEventListener("click", () => {
-    if (typeof window.gtag === "function") {
-      window.gtag("event", "conversion", {
-        send_to: "AW-18006344305/yIGlCKvBgNEdEPGEjIpD",
-      });
-    }
-  });
+document.addEventListener("click", (event) => {
+  const target = event.target;
+  const link = target instanceof Element ? target.closest('a[href*="wa.me"]') : null;
+
+  if (link && typeof window.gtag === "function") {
+    window.gtag("event", "conversion", {
+      send_to: "AW-18006344305/yIGlCKvBgNEdEPGEjIpD",
+    });
+  }
 });
 
 const revealItems = document.querySelectorAll(

@@ -137,6 +137,8 @@ footer { min-height: 150px; display: flex; align-items: center; justify-content:
 .footer-brand { color: #fff; }
 .footer-brand strong { display: block; font-size: 26px; }
 .footer-brand span { font-size: 10px; letter-spacing: 1.8px; text-transform: uppercase; }
+.footer-services { display: flex; flex-wrap: wrap; gap: 8px 14px; max-width: 430px; font-size: 12px; }
+.footer-services a:hover { color: #56d5f5; }
 .mobile-actions { display: none; }
 
 .campaign-header { position: relative; }
